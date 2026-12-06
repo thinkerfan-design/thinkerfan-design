@@ -75,9 +75,8 @@
 
 ### 📫 联系我
 
-- 邮箱：your.email@example.com
-- 微信 / 公众号：填写你的
-- X / Twitter：[@your_handle](https://x.com/your_handle)
+- 邮箱：thinkerfan@gmail.com
+- X / Twitter：@thinkerf73396
 
 <div align="center">
 
